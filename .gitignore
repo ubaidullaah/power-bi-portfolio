@@ -1,0 +1,9 @@
+# Power BI Desktop temporary and cache files
+*.pbix.bak
+~$*
+.pbi/
+
+# editors and OS
+.vscode/
+.DS_Store
+Thumbs.db
